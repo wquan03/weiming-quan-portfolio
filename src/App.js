@@ -62,7 +62,7 @@ function App() {
               <p>Welcome to my Website!</p>
             </div>
             <div id ='text'>
-              <p>I am a third-year computer science student at the University of Toronto Mississauga, with a passion for statistics and economics. I am also an analyst at the Capital Management club at UTM.</p>
+              <p>I am a computer science student at the University of Toronto Mississauga, with a passion for statistics and economics.</p>
               <p>In my free time, I enjoy coding, traveling, gaming, and attending hackathons to challenge myself.</p>
               <p>Fell free to check out "My Projects" to see some of my work and reach out to me at "My Contacts"!</p>
             </div>
@@ -90,7 +90,7 @@ function App() {
                         </div>
                         <div className ='right-card'>
                           <p>This is a google extension that determines the credibility of the input news article. </p>
-                          <Button variant="primary" onClick = {event => window.open('https://github.com/CaptainGod123/Hack_The_Valley_2022_Fake_News_Detector', '_blank')}>Github</Button>
+                          <Button variant="primary" onClick = {event => window.open('https://github.com/wquan03/Hack_The_Valley_2022_Fake_News_Detector', '_blank')}>Github</Button>
                         </div>
                       </div>
                     </Card.Text>
@@ -108,7 +108,7 @@ function App() {
                         </div>
                         <div className ='right-card'>
                           <p>This is a fintech application that helps users practice their investing skills in the stock market. It is designed for a target group who are new to stock investing.</p>
-                          <Button variant="primary" onClick = {event => window.open('https://github.com/CaptainGod123/StockThePast', '_blank')}>Github</Button>
+                          <Button variant="primary" onClick = {event => window.open('https://github.com/wquan03/StockThePast', '_blank')}>Github</Button>
                         </div>
                       </div>
                     </Card.Text>
@@ -131,7 +131,7 @@ function App() {
                         </div>
                         <div className ='right-card'>
                           <p>This is an application that allows users to make a phone call to ChatGPT for easier access.</p>
-                          <Button variant="primary" onClick = {event => window.open('https://github.com/CaptainGod123/DeerHack_CallGPT', '_blank')}>Github</Button>
+                          <Button variant="primary" onClick = {event => window.open('https://github.com/wquan03/DeerHack_CallGPT', '_blank')}>Github</Button>
                         </div>
                       </div>
                     </Card.Text>
@@ -149,7 +149,7 @@ function App() {
                         </div>
                         <div className ='right-card'>
                           <p>This personal website is written in the languages JavaScript (React), CSS, and HTML.</p>
-                          <Button variant="primary" onClick = {event => window.open('https://github.com/CaptainGod123/weiming-quan-portfolio', '_blank')}>Github</Button>
+                          <Button variant="primary" onClick = {event => window.open('https://github.com/wquan03/weiming-quan-portfolio', '_blank')}>Github</Button>
                         </div>
                       </div>
                     </Card.Text>
@@ -177,7 +177,7 @@ function App() {
               <p>Linkedin</p>
             </li>
             <li>
-                <Button size="lg" variant="top" onClick={event =>  window.open('https://github.com/CaptainGod123', '_blank')}>
+                <Button size="lg" variant="top" onClick={event =>  window.open('https://github.com/wquan03', '_blank')}>
                   <img src={github} alt="me"/>
                 </Button>
                 <p>Github</p>
