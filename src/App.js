@@ -212,7 +212,8 @@ function App() {
                 <p>Email</p>
             </li>
             <li>
-                <Button size="lg" variant="top" onClick={event =>  window.open(resumePDF, '_blank')}>
+                {/* <Button size="lg" variant="top" onClick={event =>  window.open(resumePDF, '_blank')}> */}
+                <Button size="lg" variant="top" onClick={event =>  window.open('https://drive.google.com/file/d/1ZtQF9SaxcxFnIG4IDVf9NJUOluMYc_wD/view?usp=sharing', '_blank')}>
                   <img src={resume} alt="me"/>
                 </Button>
                 <p>Resume</p>
