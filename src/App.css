@@ -56,7 +56,7 @@
   #text {
     text-align: left;
     font-size: 1.6rem;
-    max-height: 350px;  
+    max-height: 22rem;   
     overflow-y: auto;
     padding-right: 10px;
    }
@@ -153,8 +153,6 @@
     width: 50%;
     display: block;
     height: inherit;
-    /* align-items: stretch; */
-
   }
   
   #header {
@@ -165,7 +163,7 @@
   #text {
     text-align: left;
     font-size: 1.6vw;
-    max-height: 375px;
+    max-height: 28vw;
     overflow-y: auto; 
     padding-right: 10px;
   }
