@@ -35,14 +35,17 @@
     position: relative;
     font-family: American Typewriter, serif;
     top: 15%;
+    display: flex;
+    align-items: stretch; 
   }
   
   #right-column {
     background-color: white;
     float: left;
     width: 50%;
-    display: block;
-    height:inherit;
+    display: flex;
+    flex-direction: column;
+    height: inherit;
   }
   
   #header {
@@ -53,12 +56,15 @@
   #text {
     text-align: left;
     font-size: 1.6rem;
-  }
+    max-height: 350px;  
+    overflow-y: auto;
+    padding-right: 10px;
+   }
     
   #left-column{
     float: left;
     width: 45%;
-    height: inherit;
+    /* height: inherit; */
     text-align: center;
   }
 
@@ -136,6 +142,9 @@
     position: relative;
     font-family: American Typewriter, serif;
     top: 15%;
+
+    display: flex;
+    align-items: stretch; 
   }
   
   #right-column {
@@ -143,7 +152,9 @@
     float: left;
     width: 50%;
     display: block;
-    height:inherit;
+    height: inherit;
+    /* align-items: stretch; */
+
   }
   
   #header {
@@ -154,6 +165,9 @@
   #text {
     text-align: left;
     font-size: 1.6vw;
+    max-height: 375px;
+    overflow-y: auto; 
+    padding-right: 10px;
   }
     
   #left-column {

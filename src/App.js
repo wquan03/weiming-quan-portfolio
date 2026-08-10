@@ -62,9 +62,32 @@ function App() {
               <p>Welcome to my Website!</p>
             </div>
             <div id ='text'>
-              <p>I am a computer science student at the University of Toronto Mississauga, with a passion for statistics and economics.</p>
+              {/* <p>I am a second-year computer science student at the University of Toronto Mississauga, with a passion for statistics and economics. I am also an analyst at the Capital Management club at UTM.</p>
               <p>In my free time, I enjoy coding, traveling, gaming, and attending hackathons to challenge myself.</p>
-              <p>Fell free to check out "My Projects" to see some of my work and reach out to me at "My Contacts"!</p>
+              <p>Fell free to check out "My Projects" to see some of my work and reach out to me at "My Contacts"!</p> */}
+              <p>
+                I am a data-driven professional with a deep passion for utilizing analytics to solve complex challenges. 
+                My undergraduate studies in Computer Science and Economics provided a strong technical and theoretical foundation, 
+                which I am now advancing through the Master of Science in Business Analytics (MSBA) program at Carnegie Mellon University's Tepper School of Business. 
+              </p>
+              <p>
+                My internship experiences at RBC and the IESO sparked my passion for data innovation. 
+                In these roles, I developed a strong analytical foundation and experienced the definitive impact of optimized data architectures, 
+                as well as standardized data structures, which have proven to be some of the most essential drivers of effective and actionable business intelligence. 
+              </p>
+              <p>
+                Driven by these insights, I am actively seeking opportunities to design sustainable data solutions, 
+                build reusable frameworks, and accelerate complex data pipelines to empower downstream analytics.
+              </p>
+              <p>
+                Academic Foundation: <br />
+                Master of Science in Business Analytics (MSBA) @ Carnegie Mellon University - Tepper School of Business <br />
+                Honours Bachelor of Science in Computer Science & Economics @ University of Toronto
+              </p>
+              <p>
+                Core Competencies: <br />
+                Data Engineering | Data Optimization | Quantitative Analytics | Predictive Modeling | Business Intelligence | Reusable Data Frameworks | Data-Driven Decision-Making | Python | R | SQL | Tableau
+              </p>
             </div>
           </div>
         </div>
@@ -90,7 +113,7 @@ function App() {
                         </div>
                         <div className ='right-card'>
                           <p>This is a google extension that determines the credibility of the input news article. </p>
-                          <Button variant="primary" onClick = {event => window.open('https://github.com/wquan03/Hack_The_Valley_2022_Fake_News_Detector', '_blank')}>Github</Button>
+                          <Button variant="primary" onClick = {event => window.open('https://github.com/CaptainGod123/Hack_The_Valley_2022_Fake_News_Detector', '_blank')}>Github</Button>
                         </div>
                       </div>
                     </Card.Text>
@@ -108,7 +131,7 @@ function App() {
                         </div>
                         <div className ='right-card'>
                           <p>This is a fintech application that helps users practice their investing skills in the stock market. It is designed for a target group who are new to stock investing.</p>
-                          <Button variant="primary" onClick = {event => window.open('https://github.com/wquan03/StockThePast', '_blank')}>Github</Button>
+                          <Button variant="primary" onClick = {event => window.open('https://github.com/CaptainGod123/StockThePast', '_blank')}>Github</Button>
                         </div>
                       </div>
                     </Card.Text>
@@ -131,7 +154,7 @@ function App() {
                         </div>
                         <div className ='right-card'>
                           <p>This is an application that allows users to make a phone call to ChatGPT for easier access.</p>
-                          <Button variant="primary" onClick = {event => window.open('https://github.com/wquan03/DeerHack_CallGPT', '_blank')}>Github</Button>
+                          <Button variant="primary" onClick = {event => window.open('https://github.com/CaptainGod123/DeerHack_CallGPT', '_blank')}>Github</Button>
                         </div>
                       </div>
                     </Card.Text>
@@ -149,7 +172,7 @@ function App() {
                         </div>
                         <div className ='right-card'>
                           <p>This personal website is written in the languages JavaScript (React), CSS, and HTML.</p>
-                          <Button variant="primary" onClick = {event => window.open('https://github.com/wquan03/weiming-quan-portfolio', '_blank')}>Github</Button>
+                          <Button variant="primary" onClick = {event => window.open('https://github.com/CaptainGod123/weiming-quan-portfolio', '_blank')}>Github</Button>
                         </div>
                       </div>
                     </Card.Text>
@@ -167,7 +190,7 @@ function App() {
           <p>My Contacts</p>
         </div>
         <div className ='contacts'>
-          <div>
+          <ul>
             <li>
               <div>
                 <Button size="lg" variant="top" onClick={event =>  window.open('https://www.linkedin.com/in/weiming-quan-6280b0243/', '_blank')}>
@@ -177,7 +200,7 @@ function App() {
               <p>Linkedin</p>
             </li>
             <li>
-                <Button size="lg" variant="top" onClick={event =>  window.open('https://github.com/wquan03', '_blank')}>
+                <Button size="lg" variant="top" onClick={event =>  window.open('https://github.com/CaptainGod123', '_blank')}>
                   <img src={github} alt="me"/>
                 </Button>
                 <p>Github</p>
@@ -194,7 +217,7 @@ function App() {
                 </Button>
                 <p>Resume</p>
             </li>
-          </div>
+          </ul>
         </div>
 
       </div>
