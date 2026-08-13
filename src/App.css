@@ -157,13 +157,13 @@
   
   #header {
     text-align: center;
-    font-size: 3.7vw;
+    font-size: 3.6vw;
   }
   
   #text {
     text-align: left;
     font-size: 1.6vw;
-    max-height: 28vw;
+    max-height: 26vw;
     overflow-y: auto; 
     padding-right: 10px;
   }
