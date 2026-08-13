@@ -1,6 +1,6 @@
 {
   "files": {
-    "main.css": "/weiming-quan-portfolio/static/css/main.58e7e591.css",
+    "main.css": "/weiming-quan-portfolio/static/css/main.19ed437d.css",
     "main.js": "/weiming-quan-portfolio/static/js/main.ee7bdb02.js",
     "static/js/787.0c3f432a.chunk.js": "/weiming-quan-portfolio/static/js/787.0c3f432a.chunk.js",
     "static/media/me1.jpg": "/weiming-quan-portfolio/static/media/me1.d2b783860ec90c539fe2.jpg",
@@ -16,12 +16,12 @@
     "index.html": "/weiming-quan-portfolio/index.html",
     "static/media/linkedin.svg": "/weiming-quan-portfolio/static/media/linkedin.27a3f479ca1bbb0ceef19e395081fb94.svg",
     "static/media/email.svg": "/weiming-quan-portfolio/static/media/email.0e360d89f55ba99cc1ef1d224e5829b2.svg",
-    "main.58e7e591.css.map": "/weiming-quan-portfolio/static/css/main.58e7e591.css.map",
+    "main.19ed437d.css.map": "/weiming-quan-portfolio/static/css/main.19ed437d.css.map",
     "main.ee7bdb02.js.map": "/weiming-quan-portfolio/static/js/main.ee7bdb02.js.map",
     "787.0c3f432a.chunk.js.map": "/weiming-quan-portfolio/static/js/787.0c3f432a.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.58e7e591.css",
+    "static/css/main.19ed437d.css",
     "static/js/main.ee7bdb02.js"
   ]
 }
