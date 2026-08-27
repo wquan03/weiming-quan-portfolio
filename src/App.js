@@ -1,6 +1,6 @@
 // import logo from './logo.svg';
 
-import React from 'react';
+import React, { useState } from 'react';
 
 import './App.css';
 import 'bootstrap/dist/css/bootstrap.min.css';
@@ -13,7 +13,6 @@ import Button from 'react-bootstrap/Button';
 import Card from 'react-bootstrap/Card';
 import Particles from './components/ParticlesBG';
 import Carousel from 'react-bootstrap/Carousel';
-import resumePDF from './image/Weiming Quan resume.pdf';
 
 import homePic from './image/homepic.png';
 import fakenews from './image/fakenews.jpg';
@@ -26,10 +25,16 @@ import linkedin from './image/linkedin.svg';
 import resume from './image/resume.svg';
 import myPic1 from './image/me1.jpg';
 import myPic2 from './image/Winning Price Pic.jpg';
-
+import myPic3 from './image/Running PBs.jpg';
 
 
 function App() {
+  const [index, setIndex] = useState(0);
+
+  const handleSelect = (selectedIndex) => {
+    setIndex(selectedIndex);
+  };
+
   return (
     <div className="App">
       <Navbar bg="dark" variant="dark" sticky = "top" expand = "sm" collapseOnSelect>
@@ -52,7 +57,36 @@ function App() {
         <div id="container">
           <div id="left-column" >
             <div className ='pic'>
-              <img src = {myPic1} alt = "me" />
+              <Carousel 
+                activeIndex={index} 
+                onSelect={handleSelect} 
+                variant={index === 1 ? "dark" : undefined}
+              >
+                <Carousel.Item>
+                  <img
+                    className="mx-auto d-block" 
+                    src={myPic1}
+                    alt="First slide"
+                  />
+                </Carousel.Item>
+                
+                <Carousel.Item>
+                  <img
+                    className="mx-auto d-block" 
+                    src={myPic2}
+                    alt="Second slide"
+                  />
+                </Carousel.Item>
+                
+                <Carousel.Item>
+                  <img
+                    className="mx-auto d-block" 
+                    src={myPic3}
+                    alt="Third slide"
+                  />
+                </Carousel.Item>
+
+              </Carousel>
             </div>
           </div>
 

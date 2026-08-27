@@ -3,6 +3,12 @@
   /* visibility: hidden; */
 }
 
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  /* This filter forces the white arrow SVGs to permanently become black */
+  filter: invert(1) grayscale(100); 
+}
+
 .content {
   padding: 12px;
   overflow: auto; 
@@ -36,7 +42,7 @@
     font-family: American Typewriter, serif;
     top: 15%;
     display: flex;
-    align-items: stretch; 
+    align-items: center; 
   }
   
   #right-column {
@@ -64,14 +70,20 @@
   #left-column{
     float: left;
     width: 45%;
-    /* height: inherit; */
     text-align: center;
   }
 
-  
-  .pic img{
+  .pic img {
     position: relative;
     max-width: 500px;
+    max-height: 35rem;
+    object-fit: cover; 
+  }
+
+  .pic .carousel-inner {
+    height: 35rem; 
+    display: flex;
+    align-items: center; 
   }
   
   /*Projects*/
@@ -171,14 +183,21 @@
   #left-column {
     float: left;
     width: 45%;
-    height:inherit;
+    height: inherit;
     text-align: center;
   }
-  
-  .pic img{
+
+  .pic img {
     position: relative;
-    width: 85%;
-    max-width: 500px;
+    max-width: 325px;
+    max-height: 40vw;
+    object-fit: cover; 
+  }
+
+  .pic .carousel-inner {
+    height: 40vw; 
+    display: flex;
+    align-items: center; 
   }
   
   /*Projects*/
@@ -262,12 +281,21 @@
     text-align: left;
     font-size: 1rem;
   }
-  
-  .pic img{
+
+  .pic img {
     position: relative;
-    width: 80%;
     max-width: 500px;
+    max-height: 450px;
+    object-fit: cover; 
   }
+
+  .pic .carousel-inner {
+    height: 450px; 
+    display: flex;
+    align-items: center; 
+  }
+
+  
   
   /*Projects*/
   #project-container {
@@ -339,11 +367,18 @@
     text-align: left;
     font-size: 3.7vw;
   }
-  
-  .pic img{
+
+  .pic img {
     position: relative;
-    width: 80%;
     max-width: 500px;
+    max-height: 450px;
+    object-fit: cover; 
+  }
+
+  .pic .carousel-inner {
+    height: 450px; 
+    display: flex;
+    align-items: center; 
   }
   
   /*Projects*/
